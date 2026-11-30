@@ -5,7 +5,7 @@ updated = 2026-11-30
 description = "In this blog, I discuss about how I accidentally became an author."
 
 [extra]
-keywords = [percy jackson, magnus chase, circe, the odyssey, the six olympians, the adventures of swarn]
+keywords = ["percy jackson", "magnus chase", "circe", "the odyssey", "the six olympians", "the adventures of swarn"]
 +++
 
 Hey everyone,
