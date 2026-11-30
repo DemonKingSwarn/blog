@@ -1,0 +1,58 @@
+#!/bin/sh
+set -eu
+
+title="$*"
+slug=$(printf '%s' "$title" | tr '\n' ' ' | tr '[:upper:]' '[:lower:]' |
+    sed 's/[^[:alnum:]]\{1,\}/-/g; s/^-//; s/-$//')
+if [ -z "$slug" ]; then
+    printf 'Usage: %s TITLE (include at least one letter or number)\n' "${0##*/}" >&2
+    exit 1
+fi
+
+script_path=$(realpath -- "$0")
+today=$(date +%F)
+post="${script_path%/*}/content/posts/$today-$slug.md"
+
+# Escape TOML control characters while preserving UTF-8 title bytes.
+toml_title=$(LC_ALL=C POST_TITLE="$title" awk '
+BEGIN {
+    for (i = 1; i < 32; i++) {
+        escape[sprintf("%c", i)] = sprintf("\\u%04X", i)
+    }
+    escape[sprintf("%c", 127)] = "\\u007F"
+    escape["\\"] = "\\\\"
+    escape["\""] = "\\\""
+    title = ENVIRON["POST_TITLE"]
+    printf "\""
+    for (i = 1; i <= length(title); i++) {
+        char = substr(title, i, 1)
+        printf "%s", (char in escape ? escape[char] : char)
+    }
+    printf "\""
+}')
+
+# Noclobber protects existing posts even if two invocations race.
+if ! (
+    set -C
+    {
+        printf '+++\ntitle = %s\ndate = %s\nupdated = %s\n' "$toml_title" "$today" "$today" &&
+        printf 'description = "A brief summary for the post"\n\n[extra]\nkeywords = []\n+++\n\n'
+    } > "$post"
+); then
+    printf 'Could not create post: %s\n' "$post" >&2
+    exit 1
+fi
+
+editor=${VISUAL:-${EDITOR:-vi}}
+if command -v "$editor" >/dev/null 2>&1; then
+    exec "$editor" "$post"
+fi
+
+# Allow an editor followed by flags, without evaluating the value as shell code.
+set -f
+set -- $editor
+if [ "$#" -eq 0 ]; then
+    printf 'Set VISUAL or EDITOR to an editor command.\n' >&2
+    exit 1
+fi
+exec "$@" "$post"
