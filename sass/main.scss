@@ -1,0 +1,120 @@
+// Layout adapted from Hugo Blog Awesome (MIT).
+// Colors from the Teide Dimmed Neovim palette.
+$text-base-color: #e7eaee;
+$text-link-blue: #8febd3;
+$text-link-blue-active: #5cceff;
+$bloquote-border: #545c7e;
+$blockquote-text: #a9b1d6;
+$inline-code-bg: #2c313a;
+$black: #e7eaee;
+$light: #383f4b;
+$smoke: #a9b1d6;
+$gray: #a9b1d6;
+$white: #1d2228;
+
+$font-family: "Helix Mono", ui-monospace, monospace;
+$base-font-size: 16px;
+$small-font-size: 14px;
+$base-line-height: 1.85;
+$normal-weight: 400;
+$bold-weight: 700;
+$narrow-size: 720px;
+$spacing-full: 30px;
+$spacing-half: 15px;
+$on-mobile: 768px;
+
+@mixin media-query($device) {
+  @media screen and (max-width: $device) { @content; }
+}
+
+@mixin relative-font-size($ratio) {
+  font-size: $base-font-size * $ratio;
+}
+
+@each $face, $weight, $style in (Regular, 400, normal), (Italic, 400, italic),
+  (Medium, 500, normal), (Bold, 700, normal), (BoldItalic, 700, italic) {
+  @font-face {
+    font-family: "Helix Mono";
+    src: url("fonts/helix-mono/HelixMono-#{$face}.woff2") format("woff2");
+    font-weight: $weight;
+    font-style: $style;
+    font-display: swap;
+  }
+}
+
+@import "base";
+@import "layout";
+@import "post";
+
+:root { color-scheme: dark; }
+
+
+a:focus-visible {
+  outline: 2px solid $text-link-blue-active;
+  outline-offset: 3px;
+}
+
+.navbar {
+  max-width: 830px;
+  margin: 0 auto;
+  padding: .5rem 1rem;
+  border-bottom: 1px solid $light;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: clamp(.6rem, 3vw, 1.4rem);
+  min-height: 42px;
+}
+
+.menu a { text-decoration: none; }
+.menu .logo { margin-right: auto; line-height: 0; }
+.menu a[aria-current="page"] { color: $text-link-blue; font-weight: 700; }
+
+.author-bio p { margin: .65rem 0; }
+.recent-section + .recent-section { margin-top: 2.5rem; }
+
+.post-item { gap: 1rem; }
+.post-item .post-item-title { overflow-wrap: anywhere; }
+.post-item .post-item-title a:hover { color: $text-link-blue; }
+.post-item-meta { color: $gray; font-size: $small-font-size; white-space: nowrap; }
+.post-year { margin-top: 1.5rem; }
+.post-meta time { margin-right: 0; }
+
+.page-content img { height: auto; }
+.page-content table { display: block; overflow-x: auto; }
+.page-content { overflow-wrap: anywhere; }
+
+code, kbd { font-family: $font-family; }
+
+:not(pre) > code, kbd {
+  padding: .1em .3em;
+  border-radius: 3px;
+  background: $inline-code-bg;
+}
+
+pre {
+  padding: .6rem 1rem;
+  border-radius: .3rem;
+  background: #171b20;
+  overflow-x: auto;
+  line-height: 1.5;
+}
+
+.giallo-l {
+  display: inline-block;
+  min-height: 1lh;
+  width: 100%;
+}
+
+.footer nav a { margin: 0 .45rem; }
+.not-found { height: auto; padding: 7rem 0; }
+
+@include media-query(520px) {
+  .author, .header { margin-top: 3rem; }
+  .post-item { align-items: baseline; }
+  .post-item-meta { font-size: .75rem; }
+}
+
+.comments { margin-top: 3rem; }

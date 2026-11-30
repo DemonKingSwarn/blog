@@ -1,0 +1,25 @@
+base_url = "https://blog.swarn.space"
+title = "Swarn's Blog"
+description = "Welcome to my weblog"
+author = "DemonKingSwarn"
+compile_sass = true
+generate_feeds = true
+feed_filenames = ["rss.xml"]
+
+[markdown.highlighting]
+theme = "Teide Dimmed"
+extra_themes = ["highlight/teide-dimmed.json"]
+
+[extra]
+tagline = "featuring a grab bag of stories, computers, photos, mind, and all the other thoughts that won’t let me go."
+image = "https://yt3.ggpht.com/a/AATXAJy8stJvLJrN0cleHvkBG4hVDcCMy3p47CZTWWtk=s900-c-k-c0xffffffff-no-rj-mo"
+twitter_username = "DemonKingSwarn"
+twitter_card = "summary"
+social_name = "Swarnaditya Singh"
+social_links = ["https://demonkingswarn.is-a.dev/linktree"]
+
+[extra.giscus]
+repo = "DemonKingSwarn/blog"
+repo_id = "R_kgDOI_MC3A"
+category_id = "DIC_kwDOI_MC3M4CaRat"
+legacy_base_url = "https://demonkingswarn.is-a.dev/blog"

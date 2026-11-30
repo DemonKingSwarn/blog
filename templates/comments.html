@@ -1,0 +1,24 @@
+{% set giscus = config.extra.giscus %}
+{# Migrated entries retain their dated Jekyll paths. #}
+{% set migrated = page.path[:5] == "/" ~ page.year %}
+<div class="comments">
+  <script src="https://giscus.app/client.js"
+          data-repo="{{ giscus.repo }}"
+          data-repo-id="{{ giscus.repo_id }}"
+          data-category-id="{{ giscus.category_id }}"
+          {% if migrated %}
+          data-mapping="specific"
+          data-term="{{ giscus.legacy_base_url }}{{ page.path[:-1] }}"
+          {% else %}
+          data-mapping="url"
+          {% endif %}
+          data-strict="0"
+          data-reactions-enabled="1"
+          data-emit-metadata="0"
+          data-input-position="bottom"
+          data-theme="dark_dimmed"
+          data-lang="{{ lang }}"
+          data-loading="lazy"
+          crossorigin="anonymous"
+          async></script>
+</div>

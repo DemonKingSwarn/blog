@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block title %}Page not found | {{ config.title }}{% endblock title %}
+
+{% block content %}
+<main class="wrapper not-found">
+  <h1 class="title">404</h1>
+  <p>Page not found.</p>
+  <p><a class="solution" href="{{ get_url(path="@/_index.md") }}">Back to the homepage</a></p>
+</main>
+{% endblock content %}

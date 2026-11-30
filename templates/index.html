@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block metadata %}
+  <meta name="description" content="{{ config.description }}">
+  <link rel="canonical" href="{{ section.permalink }}">
+{% endblock metadata %}
+
+{% block content %}
+<main class="wrapper">
+  <header class="author">
+    <h1 class="author-name">{{ config.title }}</h1>
+    <div class="author-bio">{{ section.content | safe }}</div>
+  </header>
+  {% for name in ["posts", "braindumps"] %}
+  {% set archive = get_section(path=name ~ "/_index.md") %}
+  <section class="recent-section">
+    <h2 class="posts-item-note">Recent {{ archive.title | lower }}</h2>
+    {% for entry in archive.pages[:6] %}
+      {% include "post-item.html" %}
+    {% endfor %}
+    <p><a href="{{ archive.permalink }}">See all {{ archive.title | lower }}</a></p>
+  </section>
+  {% endfor %}
+</main>
+{% endblock content %}

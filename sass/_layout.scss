@@ -1,0 +1,103 @@
+// Author
+.author {
+  margin-top: 6.3rem;
+  margin-bottom: 7.2rem;
+  text-align: center;
+
+  @include media-query($on-mobile) {
+    margin-bottom: 3em;
+  }
+
+  .author-name {
+    font-size: 1.7em;
+    margin-bottom: 2px;
+  }
+
+  .author-bio {
+    margin: 0 auto;
+    opacity: 0.9;
+    max-width: 32rem;
+    line-height: 1.688;
+  }
+}
+
+// Content
+.posts-item-note {
+  padding-bottom: .3rem;
+  font-weight: 500;
+  color: $black;
+}
+
+// List of posts
+.post-item {
+  display: flex;
+  padding-top: 5px;
+  padding-bottom: 6px;
+  justify-content: space-between;
+  flex-direction: row;
+  align-items: center;
+
+  &:not(:first-child) {
+    border-top: 1px solid $light;
+  }
+
+  .post-item-title {
+    margin: 0;
+    border: 0;
+    padding: 0;
+    font-size: $base-font-size;
+    font-weight: normal;
+    letter-spacing: 0.1px;
+
+    @include media-query($on-mobile) {
+      max-width: 15rem;
+    }
+
+    a {
+      color: $text-base-color;
+      transition: all 150ms ease-in 0s;
+
+      &:hover,
+      &focus {
+        color: $black;
+      }
+    }
+  }
+}
+
+// Footer
+.footer {
+  margin-top: 8em;
+  margin-bottom: 2em;
+  text-align: center;
+
+  @include media-query($on-mobile) {
+    margin-top: 3em;
+  }
+
+}
+
+.not-found {
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  height: 75vh;
+  .title {
+    font-size: 5em;
+    font-weight: $bold-weight;
+    line-height: 1.1;
+    color: $black;
+    text-shadow: 1px 0px 0px $text-link-blue;
+  }
+  .phrase {
+    color: $text-base-color;
+  }
+  .solution {
+    color: $text-link-blue;
+    letter-spacing: 0.5px;
+  }
+  .solution:hover {
+    color: $text-link-blue-active;
+  }
+}

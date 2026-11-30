@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block title %}{{ section.title }} | {{ config.title }}{% endblock title %}
+
+{% block metadata %}
+  <link rel="canonical" href="{{ section.permalink }}">
+{% endblock metadata %}
+
+{% block content %}
+<main class="wrapper list-page">
+  <header class="header">
+    <h1 class="header-title center">{{ section.title }}</h1>
+  </header>
+  {{ section.content | safe }}
+  {% set last_year = 0 %}
+  {% for entry in section.pages %}
+  {% if entry.year != last_year %}
+  <h2 class="post-year">{{ entry.year }}</h2>
+  {% set_global last_year = entry.year %}
+  {% endif %}
+  {% include "post-item.html" %}
+  {% endfor %}
+</main>
+{% endblock content %}

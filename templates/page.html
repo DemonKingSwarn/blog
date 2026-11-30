@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block title %}{{ page.title }} | {{ config.title }}{% endblock title %}
+
+{% block metadata %}
+  <link rel="canonical" href="{{ page.permalink }}">
+  {% if page.description %}<meta name="description" content="{{ page.description }}">{% endif %}
+  {% if page.extra.keywords %}<meta name="keywords" content="{{ page.extra.keywords | join(sep=", ") }}">{% endif %}
+{% endblock metadata %}
+
+{% block content %}
+<main class="wrapper post">
+  <article>
+    <header class="header">
+      <h1 class="header-title">{{ page.title }}</h1>
+      <p class="post-meta">
+        <time datetime="{{ page.date }}">{{ page.date | date(format="%-d %b %Y") }}</time>
+        {% if page.updated and page.updated > page.date %}
+        · Updated <time datetime="{{ page.updated }}">{{ page.updated | date(format="%-d %b %Y") }}</time>
+        {% endif %}
+      </p>
+    </header>
+    <div class="page-content">{{ page.content | safe }}</div>
+  </article>
+  {% include "comments.html" %}
+</main>
+{% endblock content %}
