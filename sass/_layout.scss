@@ -65,18 +65,6 @@
   }
 }
 
-// Footer
-.footer {
-  margin-top: 8em;
-  margin-bottom: 2em;
-  text-align: center;
-
-  @include media-query($on-mobile) {
-    margin-top: 3em;
-  }
-
-}
-
 .not-found {
   text-align: center;
   display: flex;
