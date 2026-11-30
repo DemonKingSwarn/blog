@@ -2,6 +2,8 @@
 title = "I Accidentally Started Writing A Multi-Book Series"
 date = 2026-11-30
 updated = 2026-11-30
+path = "2026/11/30/i-accidentally-started-writing-a-multi-book-series"
+aliases = ["2026/11/30/i-accidentally-started-writing-a-multi-book-series.html"]
 description = "In this blog, I discuss about how I accidentally became an author."
 
 [extra]
