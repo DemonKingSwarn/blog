@@ -14,7 +14,7 @@ keywords = ["percy jackson and the olympians", "magnus chase", "circe", "the lib
 
 Hallo, Guten Tag!
 
-Today I just want to give you all a little sneak peek into my bookshelf, these books are dear to me and have influenced me a lot more.
+Today I just want to give you all a little sneak peek into my bookshelf, these books are dear to me and have influenced me a lot into my own writing.
 
 ## Percy Jackson and the Olympians
 
