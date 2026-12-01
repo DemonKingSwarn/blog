@@ -3,8 +3,8 @@ title = "A Little Sneak Peek Into My Bookshelf"
 date = 2026-12-01
 updated = 2026-12-01
 
-path = "2026/11/30/a-little-sneak-peek-into-my-bookshelf"
-aliases = ["2026/11/30/a-little-sneak-peek-into-my-bookshelf.html"]
+path = "2026/12/01/a-little-sneak-peek-into-my-bookshelf"
+aliases = ["2026/12/01/a-little-sneak-peek-into-my-bookshelf.html"]
 
 description = "A list of the books I really enjoy reading."
 
