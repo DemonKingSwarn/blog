@@ -7,6 +7,7 @@
   {% for feed in config.feed_filenames %}
   <link rel="alternate" type="{% if feed == "rss.xml" %}application/rss+xml{% else %}application/atom+xml{% endif %}" title="{{ config.title }}" href="{{ get_url(path=feed) }}">
   {% endfor %}
+  <link rel="icon" type="image/png" href="{{ get_url(path=config.extra.favicon) }}">
   <link rel="stylesheet" href="{{ get_url(path="main.css") }}">
   {% block metadata %}{% endblock metadata %}
 </head>
