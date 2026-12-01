@@ -9,7 +9,7 @@ aliases = ["2026/11/30/a-little-sneak-peek-into-my-bookshelf.html"]
 description = "A list of the books I really enjoy reading."
 
 [extra]
-keywords = ["percy jackson and the olympians", "magnus chase", "circe", "the liberation of volga"]
+keywords = ["percy jackson and the olympians", "magnus chase", "circe", "the liberation of sita"]
 +++
 
 Hallo, Guten Tag!
