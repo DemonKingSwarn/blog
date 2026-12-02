@@ -78,7 +78,7 @@ My shell prompt of choice, it is really good.
 
 ## 8. [Helix Mono](https://helixdb.github.io/helix-mono/)
 
-Earlier I used to use _[Jetbrains Mono](https://www.jetbrains.com/lp/mono/)_, then moved to [LythMono](https://github.com/why-trv/LythMono)_ for my terminal font.
+Earlier I used to use _[Jetbrains Mono](https://www.jetbrains.com/lp/mono/)_, then moved to _[LythMono](https://github.com/why-trv/LythMono)_ for my terminal font.
 But now I stopped at HelixMono, it is a fork of Jetbrains Mono with few niceties.
 
 ---
