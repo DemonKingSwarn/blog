@@ -16,8 +16,8 @@ Hallo, Guten Tag!
 
 I have started using Linux back then in 2020, so that time the concept of ricing was still new to me. I was using `Pop!_OS` back in the day.
 That's when I met this guy, who eventually became my long time friend. He introduced me to the world of ricing, and I was introduced to the tiling window managers.
-I started out with _[i3wm](https://i3wm.org)_ and then switched to _[bspwm](https://github.com/baskerville/bspwm)_. And soon after that, I moved to [Wayland](https://wayland.freedesktop.org/), and there I started off with _River_.
-But then, I switched to _[Hyprland](https://github.com/hyprwm/hyprland)_ and then eventually came to _[niri](https://github.com/niri-wm/niri)_ which I use to this day.
+I started out with _[i3wm](https://i3wm.org)_ and then switched to _[bspwm](https://github.com/baskerville/bspwm)_. And soon after that, I moved to [Wayland](https://wayland.freedesktop.org/), and there I started off with _[River](https://codeberg.org/river/river)_.
+But then, I switched to _[Hyprland](https://github.com/hyprwm/hyprland)_ and then eventually came to _[niri](https://github.com/niri-wm/niri)_ which I use till this day.
 
 I use Arch btw.
 
@@ -45,7 +45,7 @@ My waybar is set to autohide when apps are present on screen, so that they can u
 
 This is probably the most constant thing on my system, stayed with me from _i3wm_ days to till now. I primarily uses it as my application launcher and command runner, but my scripts uses rofi too.
 
-I tried [Vicinae](https://www.vicinae.com/), and it was good but the fact that it was written in js was a turn off for me.
+I tried [Vicinae](https://www.vicinae.com/), and it was good but the fact that it's plugins are written in js was a turn off for me.
 
 ## 3. [Niri](https://github.com/niri-wm/niri)
 
