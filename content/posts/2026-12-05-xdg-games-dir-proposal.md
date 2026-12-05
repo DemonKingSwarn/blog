@@ -38,7 +38,7 @@ Why I think it could be useful for everyone:
 - Provides a common convention for Steam, Heroic Games Launcher, GOG Galaxy, Lutris, Epic Games Launcher
 - Gives native Linux game developers a predictable standard to implement
 
-![An example of the directory structure](./assets/static/imgs/xdg_proposal/directory_structure.jxl)
+![An example of the directory structure](/assets/static/imgs/xdg_proposal/directory_structure.jxl)
 
 ---
 
