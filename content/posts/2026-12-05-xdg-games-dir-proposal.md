@@ -3,8 +3,8 @@ title = "XDG_Games_Dir Proposal"
 date = 2026-12-05
 updated = 2026-12-05
 
-path = "2026/12/05/xdg-base-dir-proposal"
-aliases = ["2026/12/05/xdg-base-dir-proposal.html"]
+path = "2026/12/05/xdg-games-dir-proposal"
+aliases = ["2026/12/05/xdg-games-dir-proposal.html"]
 
 description = "This blog is a proposal for standardisation of games directory on Linux."
 
@@ -46,31 +46,35 @@ And of course, you may ask
 
 **Why not just use `XDG_DATA_HOME`?**
 
-Discoverability and interoperability across launchers and compatibility layers.
+- Discoverability and interoperability across launchers and compatibility layers.
 
 **Why should games receive special treatment?**
 
-Games are frequently distributed through multiple storefronts, executed through compatibility layers, and installed inside independently managed environments. Their persistent data should remain discoverable regardless of those environments.
+- Games are frequently distributed through multiple storefronts, executed through compatibility layers, and installed inside independently managed environments. Their persistent data should remain discoverable regardless of those environments.
 
 **What about existing games?**
 
-Gradual adoption through launcher-managed path mappings and migration.
+- Gradual adoption through launcher-managed path mappings and migration.
 
 **How would Proton identify save directories?**
 
-Per-game metadata rather than automatic detection.
+- Per-game metadata rather than automatic detection.
 
 **What happens if** `$XDG_GAMES_DIR` **is not defined?**
 
-Applications should default to `$XDG_DATA_HOME/games`, or `$HOME/.local/share/games` if `$XDG_DATA_HOME` is unset or empty. Relative paths should be treated as invalid.
+- Applications should default to `$XDG_DATA_HOME/games`, or `$HOME/.local/share/games` if `$XDG_DATA_HOME` is unset or empty. Relative paths should be treated as invalid.
 
 **Will developers be required to follow the illustrated directory structure?**
 
-No. The illustrated directory structure is a recommendation. Developers retain control over the internal organisation of their game's directory, while using a stable, unique game identifier.
+- No. The illustrated directory structure is a recommendation. Developers retain control over the internal organisation of their game's directory, while using a stable, unique game identifier.
 
-What about Steam Cloud?
+**What about Steam Cloud?**
 
-Existing cloud synchronisation must remain compatible with mapped directories.
+- Existing cloud synchronisation must remain compatible with mapped directories.
+
+**Why introduce another environment variable?**
+
+- `$XDG_GAMES_DIR` is not primarly about providing another place to store data. It's about establishing a shared interface between launchers, games, compatibility layers, backup utilities, and users.
 
 Also, this specification is not for everything as you may have thought. 
 
