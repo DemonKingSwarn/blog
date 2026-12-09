@@ -1,16 +1,19 @@
 // Layout adapted from Hugo Blog Awesome (MIT).
-// Colors from the Teide Dimmed Neovim palette.
-$text-base-color: #e7eaee;
-$text-link-blue: #8febd3;
-$text-link-blue-active: #5cceff;
-$bloquote-border: #545c7e;
-$blockquote-text: #a9b1d6;
-$inline-code-bg: #2c313a;
-$black: #e7eaee;
-$light: #383f4b;
-$smoke: #a9b1d6;
-$gray: #a9b1d6;
-$white: #1d2228;
+// Tartarus palette with warm foregrounds for contrast.
+$page-bg: #180000;
+$code-block-bg: #1e1200;
+$inline-code-bg: #2f1202;
+$light: #421502;
+$selection-bg: #4b0303;
+
+$text-base-color: #f3ded0;
+$link-accent: #ffab80;
+$link-accent-active: #ffd19e;
+$blockquote-border: $selection-bg;
+$blockquote-text: #cba997;
+$black: $text-base-color;
+$smoke: $blockquote-text;
+$gray: $blockquote-text;
 
 $font-family: "Helix Mono", ui-monospace, monospace;
 $base-font-size: 16px;
@@ -50,7 +53,7 @@ $on-mobile: 768px;
 
 
 a:focus-visible {
-  outline: 2px solid $text-link-blue-active;
+  outline: 2px solid $link-accent-active;
   outline-offset: 3px;
 }
 
@@ -70,14 +73,14 @@ a:focus-visible {
 
 .menu a { text-decoration: none; }
 .menu .logo { margin-right: auto; line-height: 0; }
-.menu a[aria-current="page"] { color: $text-link-blue; font-weight: 700; }
+.menu a[aria-current="page"] { color: $link-accent; font-weight: 700; }
 
 .author-bio p { margin: .65rem 0; }
 .recent-section + .recent-section { margin-top: 2.5rem; }
 
 .post-item { gap: 1rem; }
 .post-item .post-item-title { overflow-wrap: anywhere; }
-.post-item .post-item-title a:hover { color: $text-link-blue; }
+.post-item .post-item-title a:hover { color: $link-accent; }
 .post-item-meta { color: $gray; font-size: $small-font-size; white-space: nowrap; }
 .post-year { margin-top: 1.5rem; }
 .post-meta time { margin-right: 0; }
@@ -97,7 +100,7 @@ code, kbd { font-family: $font-family; }
 pre {
   padding: .6rem 1rem;
   border-radius: .3rem;
-  background: #171b20;
+  background: $code-block-bg;
   overflow-x: auto;
   line-height: 1.5;
 }

@@ -63,7 +63,7 @@
   }
 
   a {
-    color: $text-link-blue;
+    color: $link-accent;
     text-decoration: none;
     &[target="_blank"]::after {
       content: " \2197";
@@ -75,11 +75,11 @@
     }
 
     &:hover {
-      color: $text-link-blue-active;
+      color: $link-accent-active;
     }
 
     &:focus {
-      color: $text-link-blue;
+      color: $link-accent;
     }
   }
 
@@ -120,7 +120,7 @@
 
     &:hover {
       .anchor-head {
-        color: $text-link-blue;
+        color: $link-accent;
         opacity: 1;
       }
     }

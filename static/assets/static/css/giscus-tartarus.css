@@ -1,0 +1,109 @@
+main {
+  color-scheme: dark;
+
+  --tartarus-page: #180000;
+  --tartarus-inset: #1e1200;
+  --tartarus-surface: #2f1202;
+  --tartarus-raised: #421502;
+  --tartarus-selected: #4b0303;
+  --tartarus-text: #f3ded0;
+  --tartarus-muted: #cba997;
+  --tartarus-accent: #ffab80;
+  --tartarus-focus: #ffd19e;
+  --tartarus-border: #a16d55;
+  --tartarus-danger: #ff9289;
+  --tartarus-success: #c1d69a;
+
+  --color-fg-default: var(--tartarus-text);
+  --color-fg-muted: var(--tartarus-muted);
+  --color-fg-subtle: var(--tartarus-muted);
+  --color-canvas-default: var(--tartarus-page);
+  --color-canvas-overlay: var(--tartarus-raised);
+  --color-canvas-inset: var(--tartarus-inset);
+  --color-canvas-subtle: var(--tartarus-surface);
+  --color-border-default: var(--tartarus-border);
+  --color-border-muted: var(--tartarus-raised);
+  --color-neutral-muted: var(--tartarus-raised);
+  --color-accent-fg: var(--tartarus-accent);
+  --color-accent-emphasis: var(--tartarus-focus);
+  --color-accent-muted: var(--tartarus-border);
+  --color-accent-subtle: var(--tartarus-selected);
+  --color-success-fg: var(--tartarus-success);
+  --color-attention-fg: var(--tartarus-focus);
+  --color-attention-muted: var(--tartarus-border);
+  --color-attention-subtle: var(--tartarus-raised);
+  --color-danger-fg: var(--tartarus-danger);
+  --color-danger-muted: var(--tartarus-border);
+  --color-danger-subtle: var(--tartarus-selected);
+
+  --color-btn-text: var(--tartarus-text);
+  --color-btn-bg: var(--tartarus-surface);
+  --color-btn-border: var(--tartarus-border);
+  --color-btn-shadow: none;
+  --color-btn-inset-shadow: none;
+  --color-btn-hover-bg: var(--tartarus-raised);
+  --color-btn-hover-border: var(--tartarus-accent);
+  --color-btn-active-bg: var(--tartarus-selected);
+  --color-btn-active-border: var(--tartarus-accent);
+  --color-btn-selected-bg: var(--tartarus-selected);
+  --color-btn-primary-text: var(--tartarus-page);
+  --color-btn-primary-bg: var(--tartarus-accent);
+  --color-btn-primary-border: var(--tartarus-accent);
+  --color-btn-primary-shadow: none;
+  --color-btn-primary-inset-shadow: none;
+  --color-btn-primary-hover-bg: var(--tartarus-focus);
+  --color-btn-primary-hover-border: var(--tartarus-focus);
+  --color-btn-primary-selected-bg: var(--tartarus-focus);
+  --color-btn-primary-selected-shadow: none;
+  --color-btn-primary-disabled-text: var(--tartarus-muted);
+  --color-btn-primary-disabled-bg: var(--tartarus-raised);
+  --color-btn-primary-disabled-border: var(--tartarus-border);
+  --color-action-list-item-default-hover-bg: var(--tartarus-raised);
+  --color-segmented-control-bg: var(--tartarus-inset);
+  --color-segmented-control-button-bg: var(--tartarus-surface);
+  --color-segmented-control-button-selected-border: var(--tartarus-border);
+  --color-primer-shadow-inset: none;
+  --color-scale-gray-7: var(--tartarus-raised);
+  --color-scale-blue-8: var(--tartarus-selected);
+  --color-social-reaction-bg-hover: var(--tartarus-raised);
+  --color-social-reaction-bg-reacted-hover: var(--tartarus-selected);
+
+  --color-prettylights-syntax-comment: var(--tartarus-muted);
+  --color-prettylights-syntax-constant: #f5b570;
+  --color-prettylights-syntax-entity: #f4b6a6;
+  --color-prettylights-syntax-storage-modifier-import: var(--tartarus-text);
+  --color-prettylights-syntax-entity-tag: #eac485;
+  --color-prettylights-syntax-keyword: var(--tartarus-danger);
+  --color-prettylights-syntax-string: #eac485;
+  --color-prettylights-syntax-variable: var(--tartarus-accent);
+  --color-prettylights-syntax-brackethighlighter-unmatched: var(--tartarus-danger);
+  --color-prettylights-syntax-invalid-illegal-text: var(--tartarus-text);
+  --color-prettylights-syntax-invalid-illegal-bg: var(--tartarus-selected);
+  --color-prettylights-syntax-carriage-return-text: var(--tartarus-text);
+  --color-prettylights-syntax-carriage-return-bg: var(--tartarus-selected);
+  --color-prettylights-syntax-string-regexp: #eac485;
+  --color-prettylights-syntax-markup-list: var(--tartarus-focus);
+  --color-prettylights-syntax-markup-heading: var(--tartarus-accent);
+  --color-prettylights-syntax-markup-italic: var(--tartarus-text);
+  --color-prettylights-syntax-markup-bold: var(--tartarus-text);
+  --color-prettylights-syntax-markup-deleted-text: var(--tartarus-danger);
+  --color-prettylights-syntax-markup-deleted-bg: var(--tartarus-selected);
+  --color-prettylights-syntax-markup-inserted-text: var(--tartarus-success);
+  --color-prettylights-syntax-markup-inserted-bg: var(--tartarus-surface);
+  --color-prettylights-syntax-markup-changed-text: var(--tartarus-focus);
+  --color-prettylights-syntax-markup-changed-bg: var(--tartarus-raised);
+  --color-prettylights-syntax-markup-ignored-text: var(--tartarus-muted);
+  --color-prettylights-syntax-markup-ignored-bg: var(--tartarus-surface);
+  --color-prettylights-syntax-meta-diff-range: #f4b6a6;
+  --color-prettylights-syntax-brackethighlighter-angle: var(--tartarus-muted);
+  --color-prettylights-syntax-sublimelinter-gutter-mark: var(--tartarus-muted);
+  --color-prettylights-syntax-constant-other-reference-link: var(--tartarus-accent);
+}
+
+main .pagination-loader-container {
+  background-image: url("https://github.com/images/modules/pulls/progressive-disclosure-line-dark.svg");
+}
+
+main .gsc-loading-image {
+  background-image: url("https://github.githubassets.com/images/mona-loading-dimmed.gif");
+}

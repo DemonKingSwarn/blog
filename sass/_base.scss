@@ -29,7 +29,7 @@ body {
   overflow-x: hidden;
   position: relative;
   color: $text-base-color;
-  background-color: $white;
+  background-color: $page-bg;
   font: $normal-weight #{$base-font-size}/#{$base-line-height} $font-family;
   -webkit-text-size-adjust: 100%;
   -webkit-font-smoothing: antialiased;
@@ -176,11 +176,11 @@ a {
   text-decoration-color: $smoke;
 
   &:hover {
-    color: $text-link-blue;
+    color: $link-accent;
   }
 
   &:focus {
-    outline: 3px solid $text-link-blue-active;
+    outline: 3px solid $link-accent-active;
     outline-offset: 2px;
   }
 }
@@ -199,7 +199,7 @@ em {
 blockquote {
   color: $blockquote-text;
   opacity: 0.9;
-  border-left: 5px solid $bloquote-border;
+  border-left: 5px solid $blockquote-border;
   padding: 0 0 0 1rem;
   margin-left: .3rem;
   margin-right: .3rem;
@@ -287,7 +287,7 @@ table {
 // When mouse block a text set this color
 mark,
 ::selection {
-  background: #33394a;
+  background: $selection-bg;
   color: $black;
 }
 

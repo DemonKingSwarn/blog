@@ -7,8 +7,8 @@ generate_feeds = true
 feed_filenames = ["rss.xml"]
 
 [markdown.highlighting]
-theme = "Teide Dimmed"
-extra_themes = ["highlight/teide-dimmed.json"]
+theme = "Tartarus"
+extra_themes = ["highlight/tartarus.json"]
 
 [extra]
 favicon = "assets/static/imgs/favicon.png"
